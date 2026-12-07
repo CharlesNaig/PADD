@@ -1,0 +1,102 @@
+{
+  "padd-naig.sh": {
+    "mtime": 1786737258.7517073,
+    "ast_hash": "1ea6bc79a072993e0942dbf49e5ecd2c",
+    "semantic_hash": ""
+  },
+  "padd-web.sh": {
+    "mtime": 1787523702.649168,
+    "ast_hash": "7952fb1d9b8847e7fb79eb9a17613080",
+    "semantic_hash": ""
+  },
+  "padd.sh": {
+    "mtime": 1786737258.753225,
+    "ast_hash": "095783c9aac3c0d4b8310aff2a2d7cc6",
+    "semantic_hash": ""
+  },
+  "padd_web/__init__.py": {
+    "mtime": 1787523512.7947557,
+    "ast_hash": "5d5225f3b523054a98552ef73f383de5",
+    "semantic_hash": ""
+  },
+  "padd_web/server.py": {
+    "mtime": 1787523861.6825044,
+    "ast_hash": "d14bd596375fb28c81cb09306896ed04",
+    "semantic_hash": ""
+  },
+  "padd_web/static/app.js": {
+    "mtime": 1787523661.9321358,
+    "ast_hash": "cfc3de2462396f587a8afe48759c1c38",
+    "semantic_hash": ""
+  },
+  "tests/test_naig_tiny.py": {
+    "mtime": 1786798285.5305424,
+    "ast_hash": "f60de0d3fc473619c08432f1aaf0d2fc",
+    "semantic_hash": ""
+  },
+  "tools/apply_naig_tiny.py": {
+    "mtime": 1786798285.5317142,
+    "ast_hash": "fdb76ec2fffdd8b729e0736065a4c7c7",
+    "semantic_hash": ""
+  },
+  ".github/ISSUE_TEMPLATE/bug_report.md": {
+    "mtime": 1786737258.729079,
+    "ast_hash": "5c8f9fad4e7dcd9e26827b260e8c31cf",
+    "semantic_hash": ""
+  },
+  ".github/ISSUE_TEMPLATE/feature_request.md": {
+    "mtime": 1786737258.7305856,
+    "ast_hash": "ed2255072a8baff5cc6ef57448dcffc8",
+    "semantic_hash": ""
+  },
+  ".github/dependabot.yml": {
+    "mtime": 1786737258.733619,
+    "ast_hash": "1d4464640a0ce4e75dbd8938c9abbd48",
+    "semantic_hash": ""
+  },
+  ".github/workflows/CI.yml": {
+    "mtime": 1786737258.7356243,
+    "ast_hash": "cff67e59b414cff40c5a0eec1ae986a1",
+    "semantic_hash": ""
+  },
+  ".github/workflows/merge-conflict.yml": {
+    "mtime": 1786737258.7366192,
+    "ast_hash": "4dee63dc6e23c6b4187079f2d3df69bd",
+    "semantic_hash": ""
+  },
+  ".github/workflows/stale.yml": {
+    "mtime": 1786737258.7396266,
+    "ast_hash": "06a3285733a043b4eb2403337cee70e9",
+    "semantic_hash": ""
+  },
+  ".github/workflows/stale_pr.yml": {
+    "mtime": 1786737258.7411344,
+    "ast_hash": "acd328bd9692ac17479f8655567599b0",
+    "semantic_hash": ""
+  },
+  ".github/workflows/sync-back-to-dev.yml": {
+    "mtime": 1786737258.745169,
+    "ast_hash": "34344619f63325facc552e382ccee159",
+    "semantic_hash": ""
+  },
+  ".github/workflows/version_bump.yml": {
+    "mtime": 1786737258.746678,
+    "ast_hash": "3af3ebecbd72dd9ed568ff785917ef20",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1787523876.9822078,
+    "ast_hash": "5ef9d79438022250291635febd31a637",
+    "semantic_hash": ""
+  },
+  "docs/superpowers/plans/2026-08-24-padd-web-dashboard.md": {
+    "mtime": 1787523351.2289493,
+    "ast_hash": "f0beb4790753ea3c17155b3088352ae2",
+    "semantic_hash": ""
+  },
+  "padd_web/static/index.html": {
+    "mtime": 1787523661.9301326,
+    "ast_hash": "8be503dc732e175344b565c777ed075d",
+    "semantic_hash": ""
+  }
+}
